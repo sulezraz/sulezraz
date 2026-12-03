@@ -39,8 +39,8 @@ A Python events-platform REST API built with FastAPI and PostgreSQL, with reques
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 Two Python command-line tools for working with Git branches.
-- **Merge preview** shows where changes overlap and flags potential conflicts.
-- **Branch restore** saves and verifies a backup before moving `main` to an earlier commit.
+- **Merge conflict preview** shows where changes overlap and highlights conflicts that may need manual resolution before you merge.
+- **Commit restore and backup** creates and verifies a backup of `main` before restoring it to an earlier commit.
 Made with GPT AI.
 
 ### [Laptop Filter](https://github.com/sulezraz/laptop-filter)
